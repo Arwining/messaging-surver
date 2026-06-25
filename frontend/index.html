@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Encrypted Chat</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<h2>Encrypted Chat</h2>
+
+<div>
+    <button id="allChatBtn">Join All Chat</button>
+    <button id="privateChatBtn">Join Private Chat</button>
+</div>
+
+<div id="chatContainer" style="border:1px solid #ccc; height:300px; overflow:auto; margin-top:10px;">
+    <!-- Messages will appear here -->
+</div>
+
+<div style="margin-top:10px;">
+    <input type="text" id="messageInput" placeholder="Type your message..." />
+    <button id="sendBtn">Send</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
